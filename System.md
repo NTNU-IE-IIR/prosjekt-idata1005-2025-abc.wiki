@@ -1,0 +1,1 @@
+Here you will find information about system guides, system diagrams, and the structure of the project.
