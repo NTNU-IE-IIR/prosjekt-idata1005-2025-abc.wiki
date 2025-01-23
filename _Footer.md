@@ -1,1 +1,1 @@
-<- [Back to source code.](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc)
+[<- Back to source code.](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc)
