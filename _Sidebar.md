@@ -23,8 +23,6 @@ This section outlines the **functional and technical requirements** of the syste
   - [Universal Design](link-to-universal-design)  
   - [Usability Tests](link-to-usability-tests) 
   - [Requirement Specifications & Functional Requirments](Link-to-requirments)
- 
-
 ---
 
 ## ⚙ System  
