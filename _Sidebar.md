@@ -21,7 +21,9 @@ This section outlines the **functional and technical requirements** of the syste
   - [Sequence Diagrams](link-to-sequence-diagrams)  
   - [Wireframes](link-to-wireframes)  
   - [Universal Design](link-to-universal-design)  
-  - [Usability Tests](link-to-usability-tests)  
+  - [Usability Tests](link-to-usability-tests) 
+  - [Requirement Specifications & Functional Requirments](Link-to-requirments)
+ 
 
 ---
 
