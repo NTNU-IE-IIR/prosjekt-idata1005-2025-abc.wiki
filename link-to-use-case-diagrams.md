@@ -1,4 +1,10 @@
-# Task Management System
+# 🏠 H.O.M.E. Application – Use Case Diagram  
+
+Below is the **Use Case Diagram** for the H.O.M.E. application, illustrating interactions between users and developers.  
+
+![H.O.M.E. Use Case Diagram](https://github.com/user-attachments/assets/beb09c68-9832-4bcd-a768-f026ec220214)  
+
+---
 
 ## 🟢 User Features  
 
