@@ -61,7 +61,7 @@ Overall, the MVP is functional but suffers discoverability and feedback gaps tha
 
 ## 5  Next Steps
 1. Implement **R1–R3** in the next sprint (starts 28 Apr 2025).  
-2. Quick A/B test of a new "Add Task" button with original two participants.  
+2. Quick A/B test of a new _Add Task_ button with the original two participants.  
 3. Consider switching to the standard **SUS** questionnaire for more robust benchmarking.
 
 ---
