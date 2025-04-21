@@ -23,6 +23,7 @@ This section outlines the **functional and technical requirements** of the syste
   - [Universal Design](link-to-universal-design)  
   - [Usability Tests](link-to-usability-tests) 
   - [Requirement Specifications & Functional Requirments](Link-to-requirments)
+
 ---
 
 ## ⚙ System  
@@ -36,4 +37,4 @@ The **System section** covers the **architecture, code structure, and testing**.
   - [Installation Manual](link-to-installation-manual)  
   - [User Manual](link-to-user-manual)  
   - [Testing](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Testing-Results)
-    -[MVP Usability Test Report](asdasdasdasd)
+    - [MVP Usability Test Report](asdasdasdasd)
