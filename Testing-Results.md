@@ -7,8 +7,8 @@ Our goal is to catch usability and functional issues early, so that fixes are ch
 
 | Phase | Date | Scope | Participants | Outcome | Report |
 |-------|------|-------|--------------|---------|--------|
-| Wireframe Usability Test | 2025‑03‑15 | Figma wireframes (nav + core flows) | 1 users | Exposed 3 critical nav dead‑ends | [Wireframe Test](Wireframe-Test) |
-| MVP Usability Test | 2025‑02‑15 | Clickable MVP | 2 users | High task‑completion, but low button affordance | [MVP Usability Test Report](MVP-Usability-Test-Report) |
+| Wireframe Usability Test | 2025‑02‑15 | Figma wireframes (nav + core flows) | 1 users | Exposed 3 critical nav dead‑ends | [Wireframe Test](Wireframe-Test) |
+| MVP Usability Test | 2025‑04‑05 | Clickable MVP | 2 users | High task‑completion, but low button affordance | [MVP Usability Test Report](MVP-Usability-Test-Report) |
 
 > **Key improvement already in flight:** add hover styling + pointer cursor to all interactive buttons.
 
