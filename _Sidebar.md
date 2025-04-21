@@ -31,7 +31,7 @@ The **System section** covers the **architecture, code structure, and testing**.
 
 - [System Overview](link-to-system)  
   - [Project Structure](link-to-project-structure)  
-  - [Class Diagram](link-to-class-diagram)  
+  - [Class Diagram](class-diagram)  
   - [Persistence](link-to-persistence)  
   - [Source Code](link-to-source-code)  
   - [Installation Manual](link-to-installation-manual)  
