@@ -61,8 +61,8 @@ Overall, the MVP is functional but suffers discoverability and feedback gaps tha
 
 ## 5  Next Steps
 1. Implement **R1–R3** in the next sprint (starts 28 Apr 2025).  
-2. Quick A/B test of new Add Task CTA with original two participants.  
-3. Consider switching to the standard **SUS** questionnaire once ≥ 5 users are available for more robust benchmarking.
+2. Quick A/B test of a new "Add Task" button with original two participants.  
+3. Consider switching to the standard **SUS** questionnaire for more robust benchmarking.
 
 ---
 
