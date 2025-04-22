@@ -15,7 +15,7 @@ This section outlines the **functional and technical requirements** of the syste
 
 - [Requirements Overview](link-to-requirements)  
   - [Use-Case Diagrams](link-to-use-case-diagrams)  
-  - [Domain Model](link-to-domain-model)  
+  - [Domain Model](domain-model)  
   - [Sequence Diagrams](link-to-sequence-diagrams)  
   - [Wireframes](link-to-wireframes)  
   - [Universal Design](link-to-universal-design)  
