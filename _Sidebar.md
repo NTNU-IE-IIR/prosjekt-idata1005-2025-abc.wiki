@@ -32,7 +32,7 @@ The **System section** covers the **architecture, code structure, and testing**.
 - [System Overview](link-to-system)  
   - [Project Structure](link-to-project-structure)  
   - [Class Diagram](class-diagram)
-  - [Database model](database-model)    
+  - [Database Diagram](database-diagram)    
   - [Persistence](link-to-persistence)  
   - [Installation Manual](link-to-installation-manual)  
   - [User Manual](link-to-user-manual)  
