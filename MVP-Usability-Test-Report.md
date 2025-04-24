@@ -7,7 +7,7 @@
 | **Date of Test**    | 5 April 2025 |
 | **Prepared by**     | UX Lead (Thomas Bolli) |
 | **Participants**    | 2 users (both parents) |
-| **Environment**     | 24‑inch desktop monitors, Windows 11, Chrome |
+| **Environment**     | 24‑inch desktop monitors, Windows 11 |
 
 ---
 
