@@ -1,6 +1,6 @@
 ## Household Organization & Management Engine
 
-> This document outlines how our Household Organization & Management Engine adheres to universal design principles (WCAG “POUR”) and provides implementation guidance for future enhancements. You can copy this into your GitHub Wiki and update as the UI evolves.
+> This document outlines how our Household Organization & Management Engine adheres to universal design principles (WCAG “POUR”) and provides implementation guidance for future enhancements.
 
 ---
 
