@@ -19,7 +19,6 @@ This section outlines the **functional and technical requirements** of the syste
   - [Sequence Diagrams](link-to-sequence-diagrams)  
   - [Wireframes](link-to-wireframes)  
   - [Universal Design Guidelines](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Universal-Design-Guidelines)  
-  - [Usability Tests](link-to-usability-tests) 
   - [Requirement Specifications & Functional Requirments](Link-to-requirments)
 
 ---
