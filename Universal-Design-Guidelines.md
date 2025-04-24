@@ -36,7 +36,7 @@ This document codifies our approach to universal design for the household task-m
 ### Robust
 - **Accessibility API (4.1.1)**: Ensure JavaFX UI components implement accessible roles and properties (via `Node.setAccessibleRole()`, `setAccessibleText()`) so assistive technologies can parse content correctly.
 - **Name, Role, Value (4.1.2)**: Assign accessible names, roles, and states in JavaFX (e.g., `Button.setAccessibleRole(AccessibleRole.BUTTON)`, `setAccessibleHelp()`) so screen readers announce controls properly.
-- **Future Compatibility**: Avoid dependency on non-standard plugins; use web standards (HTML5, CSS) that work across browsers and assistive tech.
+- **Future Compatibility**: Avoid dependency on non-standard plugins;
 
 ---
 
