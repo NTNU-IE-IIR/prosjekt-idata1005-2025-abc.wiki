@@ -31,7 +31,6 @@ The **System section** covers the **architecture, code structure, and testing**.
   - [Project Structure](link-to-project-structure)  
   - [Class Diagram](class-diagram)
   - [Database Diagram](database-diagram)    
-  - [Persistence](link-to-persistence)  
   - [Installation Manual](link-to-installation-manual)  
   - [User Manual](link-to-user-manual)  
   - [Testing Results](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Testing-Results)
