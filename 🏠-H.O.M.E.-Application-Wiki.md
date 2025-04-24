@@ -1,1 +1,33 @@
-Welcome to the prosjekt-idata1005-2025-abc wiki!
+Welcome to the **H.O.M.E. Application Wiki**!  
+This wiki contains documentation on the system's **requirements, design, and implementation**.
+
+---
+
+## 📜 Vision Document  
+📄 [Vision Document (PDF)](https://studntnu-my.sharepoint.com/:w:/r/personal/thomabol_ntnu_no/_layouts/15/Doc.aspx?sourcedoc=%7BD15BD3D1-333B-43FD-8DFB-BE923D7A922E%7D&file=Software%20Vision%20document.docx&action=default&mobileredirect=true)
+
+---
+
+## 📌 Requirements  
+This section outlines the **functional and technical requirements** of the system.  
+
+- [Use-Case Diagrams](link-to-use-case-diagrams)  
+- [Domain Model](domain-model)  
+- [Sequence Diagrams](link-to-sequence-diagrams)  
+- [Wireframes](link-to-wireframes)  
+- [Universal Design Guidelines](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Universal-Design-Guidelines)  
+- [Requirement Specifications & Functional Requirments](Link-to-requirments)
+
+---
+
+## ⚙ System  
+The **System section** covers the **architecture, code structure, and testing**.
+
+- [Project Structure](link-to-project-structure)  
+- [Class Diagram](class-diagram)
+- [Database Diagram](database-diagram)    
+- [Installation Manual](link-to-installation-manual)  
+- [User Manual](link-to-user-manual)  
+- [Testing Results](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Testing-Results)
+  - [MVP Usability Test Report](mvp-usability-test-report)
+  - [Wireframe Test](wireframe-test)
