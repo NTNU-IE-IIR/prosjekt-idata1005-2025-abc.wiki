@@ -2,7 +2,7 @@
 
 Below is the **Use Case Diagram** for the H.O.M.E. application, illustrating interactions between users and developers.  
 
-![H.O.M.E. Use Case Diagram](https://github.com/user-attachments/assets/beb09c68-9832-4bcd-a768-f026ec220214)  
+![Image](https://github.com/user-attachments/assets/65a5ad6d-5960-410a-9fe2-ba095d67e9d2) 
 
 ---
 
@@ -24,7 +24,13 @@ Users can attach notes to tasks to remember important details.
 A task overview is always available so the user knows what needs to be done.  
 
 ### 📁 Create a New Project  
-If the user has multiple tasks in different areas, they can create multiple projects.  
+Users can create multiple projects if they have various tasks in different areas.  
+
+### ⛬ Log History
+The user can see all completed tasks in the history page. 
+
+### 🗝 🔒 Login page 
+Simple login page for the users. 
 
 ### 🚪 Leave a Project  
 Users can leave any project whenever they want.  
