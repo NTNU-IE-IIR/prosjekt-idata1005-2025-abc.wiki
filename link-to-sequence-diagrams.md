@@ -1,1 +1,9 @@
-![Uploading Screenshot 2025-04-24 at 10.53.19.png…]()
+<img width="978" alt="Screenshot 2025-04-24 at 10 54 04" src="https://github.com/user-attachments/assets/8321290f-edfd-4069-b821-f71040d14eee" />
+<img width="1007" alt="Screenshot 2025-04-24 at 10 53 48" src="https://github.com/user-attachments/assets/acccf75d-5cdd-4cee-93ab-951898de6424" />
+<img width="928" alt="Screenshot 2025-04-24 at 10 55 37" src="https://github.com/user-attachments/assets/5f9986e4-bc57-4ba6-be01-f8f571f5d4f8" />
+<img width="629" alt="Screenshot 2025-04-24 at 10 54 32" src="https://github.com/user-attachments/assets/790b1f58-d9ad-4889-944d-e6564179edb2" />
+<img width="955" alt="Screenshot 2025-04-24 at 10 54 15" src="https://github.com/user-attachments/assets/d359e1e9-a321-4515-8949-0d97d7831ffd" />
+<img width="955" alt="Screenshot 2025-04-24 at 10 55 25" src="https://github.com/user-attachments/assets/fa6817a1-39c9-4e80-8578-7c80208a5864" />
+<img width="898" alt="Screenshot 2025-04-24 at 10 55 12" src="https://github.com/user-attachments/assets/588510e2-49ac-40c5-8d12-8d634b4c4448" />
+<img width="927" alt="Screenshot 2025-04-24 at 10 54 56" src="https://github.com/user-attachments/assets/5c07e7c4-5341-46fe-a8f2-7eb28a34cb89" />
+<img width="901" alt="Screenshot 2025-04-24 at 10 54 44" src="https://github.com/user-attachments/assets/957ce6e2-63e5-411f-8581-95bfbe8bda4e" />
