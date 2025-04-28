@@ -1,1 +1,51 @@
-Work in progress.
+- 📂 **prosjekt-idata1005-2025-abc/**
+  - 📄 pom.xml
+  - 📄 README.md
+  - 📂 src/
+    - 📂 main/
+      - 📂 java/
+        - 📄 Main.java
+        - 📂 dbcontext/
+          - 📄 DatabaseHelper.java
+          - 📄 DataHandler.java
+        - 📂 dto/
+          - 📄 HouseholdDTO.java
+          - 📄 PriorityDTO.java
+          - 📄 StatusDTO.java
+          - 📄 TaskDTO.java
+          - 📄 UserDTO.java
+          - 📄 SelectOption.java
+        - 📂 gui/
+          - 📂 components/
+            - 📄 TaskList.java
+            - 📄 Toast.java
+            - 📄 UserList.java
+          - 📂 helpers/
+            - 📄 DialogFactory.java
+            - 📄 TaskDialogFactory.java
+            - 📄 TooltipHelper.java
+          - 📄 LoginController.java
+          - 📄 MainController.java
+        - 📂 utils/
+          - 📄 HashUtil.java
+          - 📄 Logger.java
+          - 📄 Message.java
+          - 📄 MessageTypeEnum.java
+          - 📄 PreferenceUtil.java
+      - 📂 resources/
+        - 📂 fonts/
+          - 📄 Inter_*.ttf
+        - 📂 gui/
+          - 📂 components/
+            - 📄 TaskList.fxml
+            - 📄 Toast.fxml
+            - 📄 UserList.fxml
+          - 📄 Login.fxml
+          - 📄 Main.fxml
+          - 📂 styles/
+            - 📄 global.css
+            - 📄 login.css
+        - 📂 images/
+          - 📂 icons/ …
+          - 📂 logos/ …
+  - 📂 target/ …   <!-- Maven build output -->
