@@ -25,7 +25,7 @@ This section outlines the **functional and technical requirements** of the syste
 ## ⚙ System  
 The **System section** covers the **architecture, code structure, and testing**.
 
-- [Project Structure](link-to-project-structure)  
+- [Project Structure](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Project-structure)  
 - [Class Diagram](class-diagram)
 - [Database Diagram](database-diagram)    
 - [Installation Manual](link-to-installation-manual)  
