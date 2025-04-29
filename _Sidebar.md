@@ -28,7 +28,6 @@ The **System section** covers the **architecture, code structure, and testing**.
 - [Project Structure](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Project-structure)  
 - [Class Diagram](class-diagram)
 - [Database Diagram](database-diagram)    
-- [Installation Manual](link-to-installation-manual)  
 - [User Manual](link-to-user-manual)  
 - [Testing Results](https://github.com/NTNU-IE-IIR/prosjekt-idata1005-2025-abc/wiki/Testing-Results)
   - [MVP Usability Test Report](mvp-usability-test-report)
